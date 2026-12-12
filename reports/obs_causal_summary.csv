@@ -1,0 +1,5 @@
+estimator,estimate_rmb,se,ci_low,ci_high,true_ate,bias_rmb,covers_truth
+Naive Diff-in-Means,131.423,1.413,128.653,134.193,28.0,103.423,False
+"PSM (1:1 Caliper, ATT)",33.76,1.107,31.59,35.931,28.0,5.76,False
+"IPW (Hajek, ATE)",27.368,2.108,23.236,31.501,28.0,-0.632,True
+"AIPW (Doubly Robust, ATE)",27.713,0.506,26.721,28.705,28.0,-0.287,True

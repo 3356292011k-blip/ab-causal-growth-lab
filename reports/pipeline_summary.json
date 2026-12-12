@@ -1,0 +1,216 @@
+{
+  "ab_testing": {
+    "srm_clean": {
+      "n_total": 100000,
+      "n_control": 49882,
+      "n_treatment": 50118,
+      "treat_share_pct": 50.118,
+      "chi2_stat": 0.557,
+      "p_value": 0.455488,
+      "srm_alert": false
+    },
+    "srm_bug": {
+      "n_total": 99020,
+      "n_control": 49882,
+      "n_treatment": 49138,
+      "treat_share_pct": 49.6243,
+      "chi2_stat": 5.5901,
+      "p_value": 0.018062,
+      "srm_alert": false
+    },
+    "srm_bug_slices": [
+      {
+        "dimension": "device_os",
+        "segment": "Android",
+        "n_control": 29016,
+        "n_treatment": 27892,
+        "treat_share_pct": 49.012,
+        "chi2_stat": 22.2003,
+        "p_value": 2e-06,
+        "srm_alert": true
+      },
+      {
+        "dimension": "device_os",
+        "segment": "iOS",
+        "n_control": 20866,
+        "n_treatment": 21246,
+        "treat_share_pct": 50.451,
+        "chi2_stat": 3.429,
+        "p_value": 0.064063,
+        "srm_alert": false
+      },
+      {
+        "dimension": "city_tier",
+        "segment": "1",
+        "n_control": 14051,
+        "n_treatment": 13662,
+        "treat_share_pct": 49.298,
+        "chi2_stat": 5.4603,
+        "p_value": 0.019453,
+        "srm_alert": false
+      },
+      {
+        "dimension": "city_tier",
+        "segment": "2",
+        "n_control": 20953,
+        "n_treatment": 20610,
+        "treat_share_pct": 49.587,
+        "chi2_stat": 2.8306,
+        "p_value": 0.092483,
+        "srm_alert": false
+      },
+      {
+        "dimension": "city_tier",
+        "segment": "3",
+        "n_control": 14878,
+        "n_treatment": 14866,
+        "treat_share_pct": 49.98,
+        "chi2_stat": 0.0048,
+        "p_value": 0.944528,
+        "srm_alert": false
+      }
+    ],
+    "cuped_gmv": {
+      "metric": "post_gmv",
+      "covariate": "pre_gmv",
+      "control_mean": 23.962,
+      "treatment_mean": 30.3984,
+      "raw_lift": 6.4364,
+      "raw_se": 0.4679,
+      "raw_ci": [
+        5.5193,
+        7.3534
+      ],
+      "raw_p_value": 0.0,
+      "theta": 0.52864,
+      "corr_xy": 0.787,
+      "cuped_lift": 6.3152,
+      "cuped_se": 0.2882,
+      "cuped_ci": [
+        5.7504,
+        6.8801
+      ],
+      "cuped_p_value": 0.0,
+      "variance_reduction_pct": 62.06,
+      "effective_sample_multiplier": 2.64
+    },
+    "lin_gmv": {
+      "metric": "post_gmv",
+      "covariates": [
+        "pre_gmv",
+        "pre_active_days",
+        "pre_orders",
+        "is_vip"
+      ],
+      "ate": 6.3746,
+      "se": 0.2801,
+      "ci_low": 5.8257,
+      "ci_high": 6.9235,
+      "p_value": 1.1214354879959495e-114,
+      "r_squared": 0.6418,
+      "variance_reduction_pct": 64.17
+    },
+    "dml_gmv": {
+      "outcome": "post_gmv",
+      "dml_ate": 6.3577,
+      "dml_se": 0.2852,
+      "ci_low": 5.7987,
+      "ci_high": 6.9167,
+      "p_value": 0.0,
+      "raw_se": 0.4679,
+      "variance_reduction_pct": 62.84
+    },
+    "peeking_day14_naive_fpr": 0.2325,
+    "peeking_day14_obf_fpr": 0.059
+  },
+  "observational_causal": {
+    "true_ate": 28.0,
+    "match_rate_pct": 99.95,
+    "estimators": [
+      {
+        "estimator": "Naive Diff-in-Means",
+        "estimate_rmb": 131.423,
+        "se": 1.413,
+        "ci_low": 128.653,
+        "ci_high": 134.193,
+        "true_ate": 28.0,
+        "bias_rmb": 103.423,
+        "covers_truth": false
+      },
+      {
+        "estimator": "PSM (1:1 Caliper, ATT)",
+        "estimate_rmb": 33.76,
+        "se": 1.107,
+        "ci_low": 31.59,
+        "ci_high": 35.931,
+        "true_ate": 28.0,
+        "bias_rmb": 5.76,
+        "covers_truth": false
+      },
+      {
+        "estimator": "IPW (Hajek, ATE)",
+        "estimate_rmb": 27.368,
+        "se": 2.108,
+        "ci_low": 23.236,
+        "ci_high": 31.501,
+        "true_ate": 28.0,
+        "bias_rmb": -0.632,
+        "covers_truth": true
+      },
+      {
+        "estimator": "AIPW (Doubly Robust, ATE)",
+        "estimate_rmb": 27.713,
+        "se": 0.506,
+        "ci_low": 26.721,
+        "ci_high": 28.705,
+        "true_ate": 28.0,
+        "bias_rmb": -0.287,
+        "covers_truth": true
+      }
+    ]
+  },
+  "did_panel": {
+    "true_post_att": 6.5,
+    "twfe_att": 6.983,
+    "twfe_se_clustered": 0.332,
+    "twfe_ci": [
+      6.332,
+      7.635
+    ],
+    "twfe_p_value": 5.369665629313718e-98,
+    "parallel_trends_f_pval": 0.5713,
+    "in_time_placebo": {
+      "coef": -0.165,
+      "se": 0.321,
+      "p_value": 0.6071
+    },
+    "permutation_p_value": 0.0
+  },
+  "uplift_policy": {
+    "qini_coeffs": {
+      "DR-Learner": 0.6735,
+      "T-Learner": 0.5475,
+      "Naive High-Value": -0.0643
+    },
+    "best_policy": {
+      "target_pct": 60.0,
+      "targeted_users": 60000.0,
+      "inc_gmv_rmb": 635304.0,
+      "inc_net_profit_rmb": 100737.0,
+      "subsidy_cost_rmb": 121620.0,
+      "gmv_roi": 5.22,
+      "net_profit_roi": 0.828,
+      "extra_unsubscribes": 137.0
+    },
+    "blanket_policy": {
+      "target_pct": 100.0,
+      "targeted_users": 100000.0,
+      "inc_gmv_rmb": 662898.0,
+      "inc_net_profit_rmb": 14559.0,
+      "subsidy_cost_rmb": 217456.0,
+      "gmv_roi": 3.05,
+      "net_profit_roi": 0.067,
+      "extra_unsubscribes": 327.0
+    }
+  }
+}

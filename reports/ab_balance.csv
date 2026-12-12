@@ -1,0 +1,8 @@
+covariate,control_mean,treatment_mean,smd,abs_smd,t_pvalue,ks_pvalue,balanced
+pre_gmv,41.3759,41.6051,0.00208,0.00208,0.7425,0.9766,True
+pre_active_days,3.1969,3.1848,-0.00467,0.00467,0.4604,0.7622,True
+pre_orders,0.3917,0.3936,0.00236,0.00236,0.7092,1.0,True
+pre_impressions,20.26,20.3277,0.00202,0.00202,0.7495,0.999,True
+user_tenure_days,315.116,315.1805,0.00031,0.00031,0.9608,0.3594,True
+is_vip,0.1859,0.1822,-0.00947,0.00947,0.1344,0.8882,True
+pre_coupon_usage_rate,0.4587,0.4611,0.01071,0.01071,0.0905,0.1201,True

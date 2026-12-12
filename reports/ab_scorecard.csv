@@ -1,0 +1,8 @@
+category,metric,method,control,treatment,abs_lift,rel_lift_pct,se,p_value,p_bonferroni,p_holm,p_fdr_bh,sig_fdr_05
+Primary,GMV / User (Raw),Welch t-test,23.962,30.3984,6.4364,26.86,0.4679,0.0,0.0,0.0,0.0,True
+Primary,GMV / User (CUPED),CUPED (VR=62.06%),23.962,30.3984,6.3152,26.36,0.2882,0.0,0.0,0.0,0.0,True
+Primary,Conversion Rate (CVR),Welch t-test,0.2279,0.2612,0.0333,14.62,0.0027,0.0,0.0,0.0,0.0,True
+Primary (ROI),Net Profit / User,Welch t-test,8.3867,8.4518,0.0651,0.78,0.158,0.6802656107087723,1.0,0.6802656107087723,0.6802656107087723,False
+Secondary (Ratio),CTR (Clicks/Impr),Delta Method,0.0978,0.1036,0.0058,5.91,0.0006,0.0,0.0,0.0,0.0,True
+Secondary (Ratio),AOV (GMV/Orders),Delta Method,84.3583,86.5904,2.2322,2.65,0.84794,0.008477147657328432,0.059340033601299025,0.016954295314656864,0.009890005600216505,True
+Guardrail,Push Unsubscribe Rate,Welch t-test,0.0149,0.0188,0.0039,25.92,0.0008,2.0638512792103825e-06,1.4446958954472677e-05,6.191553837631147e-06,2.8893917908945353e-06,True

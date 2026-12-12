@@ -1,0 +1,5 @@
+user_segment,total_users,cvr_lift_pp,gmv_lift_rmb,subsidy_cost_rmb,net_profit_lift_rmb,gmv_roi,unsub_lift_pp
+Non-VIP High Price-Sensitive,32651,5.39,10.74,1.94,1.82,5.53,0.371
+Non-VIP Mid Price-Sensitive,32095,4.01,7.66,1.77,0.91,4.32,0.187
+Non-VIP Low Price-Sensitive,16848,2.15,4.67,1.66,-0.03,2.81,0.633
+VIP (Sure-Thing Risk),18406,-0.15,-0.99,3.84,-4.19,-0.26,0.538

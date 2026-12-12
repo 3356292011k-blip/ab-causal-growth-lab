@@ -1,0 +1,9 @@
+[project]
+name = "ab-causal-growth-lab"
+version = "1.0.0"
+description = "Applied Statistics Portfolio: A/B Testing (CUPED/Delta Method), Observational Causal Inference (PSM/AIPW/DID), and DML Uplift Policy Optimization"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
